@@ -20,6 +20,9 @@ Modelo basado en esquema estrella compuesto por:
 - **Movies:** Lista de películas evaluadas. Incluye calificación y cantidad de votos. 
 - **Genres:** Tabla adicional creada en PowerQuery para mantener la lista de géneros a los que pertenece cada película.
 
+<img width="780" height="407" alt="image" src="https://github.com/user-attachments/assets/e0c8e415-477c-44c9-9647-b348e368c56c" />
+
+
 ## Desarrollo
 - Obtención de dataset en el sitio Kaggle.
 - Incorporar fuente de datos (csv) en proyecto Power BI
@@ -40,6 +43,8 @@ Modelo basado en esquema estrella compuesto por:
 
 ### Resumen General
 
+<img width="1418" height="781" alt="image" src="https://github.com/user-attachments/assets/6aac73da-523b-4d93-8c03-91867b41112b" />
+
 La primera página del informe, permite tener una mirada general de como se ha comportado el cine desde la década de los 80 hasta el período actual.
 
 Se incorporan KPIs clave que muestran la cantidad total de películas, la cantidad de votos acumulados, la calificación promedio y el número de títulos calificados con nota igual o superior a 9. Estas métricas nos permiten tener un acercamiento rápido al análisis.
@@ -50,7 +55,10 @@ El análisis temporal visualizado en los gráficos de líneas, permite contrasta
 
 Finalmente, la tabla nos permite explorar los títulos desde los mejores calificados a los peor evaluados. 
 
+
 ### Análisis por género
+
+<img width="1416" height="772" alt="image" src="https://github.com/user-attachments/assets/2fde994e-6c8e-4d7d-b97e-4ba54864d2d1" />
 
 En la segunda página del informe los datos toman un enfoque básado en el género. Inicializando con la categoría predominante "Drama".
 
@@ -68,7 +76,10 @@ En sintesis, la producción de películas de drama ha ido en aumento durante los
 
 Dichos análisis pueden revisarse en detalle por cada género. Pero en este caso se hizo enfoque en la categoría predominante.
 
+
 ### Análisis por década
+
+<img width="1415" height="758" alt="image" src="https://github.com/user-attachments/assets/11b96ee8-6e68-4c10-9774-5e922e36ebee" />
 
 Para la tércera página, enfocada en década. Se analiza el comportamiento en la década de 1980, época que presenta los mayores valores de evaluación de películas.
 
@@ -82,6 +93,8 @@ Se concluye que a pesar de tener un promedio sobre la media en calificaciones y 
 
 
 ### Votos vs calificación
+
+<img width="1408" height="783" alt="image" src="https://github.com/user-attachments/assets/f03388ea-bffd-49d7-ae58-9571c111c821" />
 
 La siguiente página del informe busca poder determinar si existe una relación directa entre la cantidad de votos y las calificaciones.
 
